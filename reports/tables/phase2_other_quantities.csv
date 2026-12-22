@@ -1,0 +1,11 @@
+Quantity,Value,Unit
+"Var(J) observed / Var Binomial(10, p̄)",5.54769467594315,ratio
+E[CDRSUM],0.8221503637833468,points
+Var(CDRSUM) [n],2.9663484883042326,points²
+"eta² = Var(E[X|G]) / Var(X)  (CDR group, entorhinal)",0.1079006881741085,fraction
+"Cov(CDRSUM, TH_ENTORHINAL)",-0.18077149033502737,points·mm
+"Pearson r(CDRSUM, TH_ENTORHINAL)",-0.3100220399669952,
+"Spearman rho(CDRSUM, TH_ENTORHINAL)",-0.30514156157850386,
+"Partial rank-corr(CDRSUM, entorhinal | age, sex, educ)",-0.2736966388601214,
+Bayes: LR+ = sensitivity / (1 − specificity),2.683359890735261,
+Bayes: LR−,0.670023203236554,

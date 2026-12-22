@@ -1,0 +1,52 @@
+Probability,Numerator,Denominator,Value
+P(CDR+)  [all participants with CDRSUM],480.0,1237.0,0.388
+P(Thin)  [all participants with entorhinal MRI],306.0,1224.0,0.25
+P(CDR group 0 ∩ Thin),123.0,1224.0,0.1005
+P(CDR group 0.5-1.5 ∩ Thin),79.0,1224.0,0.0645
+P(CDR group 2-4.5 ∩ Thin),72.0,1224.0,0.0588
+P(CDR group >=5 ∩ Thin),32.0,1224.0,0.0261
+P(CDR+ ∩ Thin),183.0,1224.0,0.1495
+P(CDR+)  [all participants],480.0,1237.0,0.388
+P(Dx_imp ∩ Thin),168.0,1224.0,0.1373
+P(Dx_imp)  [all participants],390.0,1237.0,0.3153
+P(Dem ∩ Thin),81.0,1224.0,0.0662
+P(Dem)  [all participants],131.0,1237.0,0.1059
+P(Thin | CDR group 0),123.0,753.0,0.1633
+P(Thin | CDR group 0.5-1.5),79.0,284.0,0.2782
+P(Thin | CDR group 2-4.5),72.0,139.0,0.518
+P(Thin | CDR group >=5),32.0,48.0,0.6667
+P(Thin | CDR+),183.0,471.0,0.3885
+P(Thin | CDR=0),123.0,753.0,0.1633
+P(CDR+ | Thin),183.0,306.0,0.598
+P(CDR+ | not Thin),288.0,918.0,0.3137
+P(Dx_imp | Thin),168.0,306.0,0.549
+P(Dem | Thin),81.0,306.0,0.2647
+P(Dx_imp | not Thin),214.0,918.0,0.2331
+P(Dem | not Thin),49.0,918.0,0.0534
+P(Dx_imp | Entorhinal Q1 (thinnest)),168.0,306.0,0.549
+P(Dem | Entorhinal Q1 (thinnest)),81.0,306.0,0.2647
+P(Dx_imp | Entorhinal Q2),86.0,306.0,0.281
+P(Dem | Entorhinal Q2),27.0,306.0,0.0882
+P(Dx_imp | Entorhinal Q3),71.0,306.0,0.232
+P(Dem | Entorhinal Q3),11.0,306.0,0.0359
+P(Dx_imp | Entorhinal Q4 (thickest)),57.0,306.0,0.1863
+P(Dem | Entorhinal Q4 (thickest)),11.0,306.0,0.0359
+P(Dx_imp | Thin & Old),106.0,184.0,0.5761
+P(Dem | Thin & Old),49.0,184.0,0.2663
+P(Dx_imp | Thin & not Old),62.0,122.0,0.5082
+P(Dem | Thin & not Old),32.0,122.0,0.2623
+P(Dx_imp | not Thin & Old),110.0,362.0,0.3039
+P(Dem | not Thin & Old),21.0,362.0,0.058
+P(Dx_imp | not Thin & not Old),104.0,556.0,0.1871
+P(Dem | not Thin & not Old),28.0,556.0,0.0504
+P(CDR+)·P(Thin)  [expected joint under independence],,,0.0962
+"P(K >= 10), K ~ Binomial(20, p̂)  [model]",,,0.2109
+"P(K >= 10), K ~ Hypergeometric  [exact]",,,0.2091
+"Bayes: P(H) [prior, Dx_imp]",382.0,1224.0,0.3121
+Bayes: P(T|H) [sensitivity],168.0,382.0,0.4398
+Bayes: P(not T|not H) [specificity],704.0,842.0,0.8361
+Bayes: P(H|T) [posterior],168.0,306.0,0.549
+Bayes: P(CDR group 0 | Thin),123.0,306.0,0.402
+Bayes: P(CDR group 0.5-1.5 | Thin),79.0,306.0,0.2582
+Bayes: P(CDR group 2-4.5 | Thin),72.0,306.0,0.2353
+Bayes: P(CDR group >=5 | Thin),32.0,306.0,0.1046

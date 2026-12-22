@@ -1,7 +1,21 @@
+# Virtual Environment
 .venv/
+venv/
+env/
+
+# Python Cache
 __pycache__/
+*.pyc
+
+# Jupyter
 .ipynb_checkpoints/
-data/raw/
-data/processed/
-*.csv
-*.zip
+
+# Data files 
+data/
+!data/README.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
